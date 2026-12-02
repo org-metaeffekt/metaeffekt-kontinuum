@@ -30,6 +30,10 @@
     <artifactId>fetch_download-asset</artifactId>
     <packaging>pom</packaging>
 
+    <properties>
+        <ant.get.verbose>off</ant.get.verbose>
+    </properties>
+
     <build>
         <plugins>
             <plugin>
@@ -66,18 +70,18 @@
                                         <if>
                                             <isset property="param.password" />
                                             <then>
-                                                <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true"
+                                                <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}"
                                                      username="${param.username}" password="${param.password}" />
                                             </then>
                                             <elseif>
                                                 <isset property="param.token" />
                                                 <then>
-                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true"
+                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}"
                                                          username="${param.username}" password="${param.token}" />
                                                 </then>
                                             </elseif>
                                             <else>
-                                                <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true"
+                                                <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}"
                                                      username="${param.username}" password="" />
                                             </else>
                                         </if>
@@ -88,12 +92,12 @@
                                             <if>
                                                 <isset property="param.header.name" />
                                                 <then>
-                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true">
+                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}">
                                                         <header name="${param.header.name}" value="${param.token}" />
                                                     </get>
                                                 </then>
                                                 <else>
-                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true">
+                                                    <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}">
                                                         <header name="Authorization" value="Bearer ${param.token}" />
                                                     </get>
                                                 </else>
@@ -103,19 +107,19 @@
                                     <elseif>
                                         <isset property="param.password" />
                                         <then>
-                                            <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true" password="${param.password}" />
+                                            <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}" password="${param.password}" />
                                         </then>
                                     </elseif>
                                     <elseif>
                                         <isset property="param.header.name" />
                                         <then>
-                                            <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true">
+                                            <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}">
                                                 <header name="${param.header.name}" value="${param.header.value}" />
                                             </get>
                                         </then>
                                     </elseif>
                                     <else>
-                                        <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="true" />
+                                        <get src="${param.asset.url}" dest="${output.asset.dir}" verbose="${ant.get.verbose}" />
                                     </else>
                                 </if>
                             </target>

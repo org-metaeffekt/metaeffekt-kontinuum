@@ -38,6 +38,9 @@
         <maven.dependency.plugin.version>3.11.0</maven.dependency.plugin.version>
         <maven.resources.plugin.version>3.5.0</maven.resources.plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- additional dependency versions; remove if no longer required -->
+        <log4j.version>2.21.1</log4j.version>
     </properties>
 
     <packaging>pom</packaging>
