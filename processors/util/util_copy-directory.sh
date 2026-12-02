@@ -11,12 +11,12 @@ input_directory="$1"
 output_dir="$2"
 
 if [[ ! -d "$input_directory" ]]; then
-  echo "Input directory does not exist: $input_directory" >&2
+  echo "[ERROR] Input directory does not exist: $input_directory" >&2
   exit 1
 fi
 
-echo "Creating parent directories of $output_dir"
+echo "[INFO] Creating parent directories of $output_dir"
 mkdir -p -- "$(dirname -- "$output_dir")"
 
-echo "Copying directory $input_directory to $output_dir"
+echo "[INFO] Copying directory $input_directory to $output_dir"
 cp -R -- "$input_directory" "$output_dir"

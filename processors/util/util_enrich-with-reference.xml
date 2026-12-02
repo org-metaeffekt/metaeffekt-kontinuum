@@ -58,6 +58,14 @@
                         </configuration>
                     </execution>
                 </executions>
+                <dependencies>
+                    <!-- FIXME: add dependency to plugin at the source in core -->
+                    <dependency>
+                        <groupId>org.apache.logging.log4j</groupId>
+                        <artifactId>log4j-to-slf4j</artifactId>
+                        <version>${log4j.version}</version>
+                    </dependency>
+                </dependencies>
             </plugin>
 
             <plugin>
