@@ -171,6 +171,12 @@
                                     <malformedCpe>cpe:2.3:a:ibm:tivoli_netcoolomnibus:8.1.0.41:*:*:*:*:*:*:*:*</malformedCpe>
                                     <replacementCpe>cpe:2.3:a:ibm:tivoli_netcoolomnibus:8.1.0.41:*:*:*:*:*:*:*</replacementCpe>
                                 </cpeCorrection>
+
+                                <!-- non-ASCII characters in product name -->
+                                <cpeCorrection>
+                                    <malformedCpe>cpe:2.3:a:hucommerce:magyar_kiegészítések_woocommerce_webáruházakhoz:*:*:*:*:*:wordpress:*:*</malformedCpe>
+                                    <replacementCpe>cpe:2.3:a:hucommerce:magyar_kiegeszitesek_woocommerce_webaruhazakhoz:*:*:*:*:*:wordpress:*:*</replacementCpe>
+                                </cpeCorrection>
                             </cpeCorrections>
 
                             <!-- Using "cpePatternCorrections" on the other hand, the "malformedCpe" accepts a regular expression (must be enclosed with '/' character) -->
