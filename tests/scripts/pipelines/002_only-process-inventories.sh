@@ -25,6 +25,7 @@ bash "$PROCESSOR_SCRIPTS_DIR/advise/advise_create-dashboard.sh" -c "$CASES_DIR/a
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_inventory-to-cyclonedx.sh" -c "$CASES_DIR/convert/convert_inventory-to-cyclonedx-02.sh" -f "$LOG_FILE"
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_cyclonedx-to-inventory.sh" -c "$CASES_DIR/convert/convert_cyclonedx-to-inventory-02.sh" -f "$LOG_FILE"
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_inventory-to-spdx.sh" -c "$CASES_DIR/convert/convert_inventory-to-spdx-02.sh" -f "$LOG_FILE"
+bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_spdx-to-inventory.sh" -c "$CASES_DIR/convert/convert_spdx-to-inventory-02.sh" -f "$LOG_FILE"
 
 bash "$PROCESSOR_SCRIPTS_DIR/report/report_create-document.sh" -c "$CASES_DIR/report/report_create-document-02.sh" -f "$LOG_FILE"
 

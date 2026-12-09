@@ -28,6 +28,7 @@ bash "$PROCESSOR_SCRIPTS_DIR/extract/extract_copy-pom-dependencies.sh" -c "$CASE
 bash "$PROCESSOR_SCRIPTS_DIR/prepare/prepare_scan-directory.sh" -c "$CASES_DIR/prepare/prepare_scan-directory-01.sh" -f "$LOG_FILE"
 
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_cyclonedx-to-inventory.sh" -c "$CASES_DIR/convert/convert_cyclonedx-to-inventory-01.sh" -f "$LOG_FILE"
+bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_spdx-to-inventory.sh" -c "$CASES_DIR/convert/convert_spdx-to-inventory-01.sh" -f "$LOG_FILE"
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_inventory-to-cyclonedx.sh" -c "$CASES_DIR/convert/convert_inventory-to-cyclonedx-01.sh" -f "$LOG_FILE"
 bash "$PROCESSOR_SCRIPTS_DIR/convert/convert_inventory-to-spdx.sh" -c "$CASES_DIR/convert/convert_inventory-to-spdx-01.sh" -f "$LOG_FILE"
 

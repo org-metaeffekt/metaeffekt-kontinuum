@@ -1,0 +1,880 @@
+{
+  "SPDXID" : "SPDXRef-DOCUMENT",
+  "spdxVersion" : "SPDX-2.3",
+  "creationInfo" : {
+    "comment" : "Organization URL: https://metaeffekt.com\nBom version: 1",
+    "created" : "2026-12-09T11:10:33Z",
+    "creators" : [ "Organization: {metaeffekt} GmbH", "Tool: {metaeffekt} Kontinuum SPDX Exporter" ],
+    "licenseListVersion" : "3.29.0"
+  },
+  "name" : "test-document",
+  "dataLicense" : "CC0-1.0",
+  "documentNamespace" : "ae-kontinuum-b5688bd1-1f81-4dd1-8839-6d639b17818f",
+  "packages" : [ {
+    "SPDXID" : "SPDXRef-gnrtd0",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: log4j-api-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: log4j-api-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Apache Log4j"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: log4j-api-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 2.14.0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.apache.logging.log4j"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: log4j-api-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "PURL: pkg:maven/org.apache.logging.log4j/log4j-api@2.14.0?type=jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "SHA1",
+      "checksumValue" : "23cdb2c6babad9b2b0dcf47c6a2c29d504e4c7a8"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "9791ac85aa3cdad633e512192766f84995eddf4db188cc42facec52a0dae15e8"
+    }, {
+      "algorithm" : "MD5",
+      "checksumValue" : "4876a0d414b3c2a01c10b6e96d70b62d"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "externalRefs" : [ {
+      "referenceCategory" : "PACKAGE-MANAGER",
+      "referenceLocator" : "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.0?type=jar",
+      "referenceType" : "purl"
+    } ],
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "log4j-api-2.14.0.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "2.14.0"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd1",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.apache.logging.log4j"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: log4j-core-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: log4j-core-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "PURL: pkg:maven/org.apache.logging.log4j/log4j-core@2.14.0?type=jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 2.14.0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Apache Log4j"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: log4j-core-2.14.0.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: log4j-core-2.14.0.jar"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "SHA256",
+      "checksumValue" : "f04ee9c0ac417471d9127b5880b96c3147249f20674a8dbb88e9949d855382a8"
+    }, {
+      "algorithm" : "MD5",
+      "checksumValue" : "862c00b2e854f9c0f1e8d8409d23d899"
+    }, {
+      "algorithm" : "SHA1",
+      "checksumValue" : "e257b0562453f73eabac1bc3181ba33e79d193ed"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "externalRefs" : [ {
+      "referenceCategory" : "PACKAGE-MANAGER",
+      "referenceLocator" : "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.0?type=jar",
+      "referenceType" : "purl"
+    } ],
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "log4j-core-2.14.0.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "2.14.0"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd2",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-aop-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-aop-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-aop-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-aop-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "MD5",
+      "checksumValue" : "953a41d016a5bc9d9e8ace3d90d499c9"
+    }, {
+      "algorithm" : "SHA1",
+      "checksumValue" : "f049146a55991e89c0f04b9624f1f69e1763d80f"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "1f6bb90bc78fa69506841c24c33f29790650e092dab96a35e56441f045ae216d"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-aop-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd3",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-beans-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-beans-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-beans-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-beans-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "SHA1",
+      "checksumValue" : "24cc27af89edc1581a57bb15bc160d2353f40a0e"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "b354f54923139b8d86bc594452a6f53329da7b1e0c2a6402f9d9ca24837091ad"
+    }, {
+      "algorithm" : "MD5",
+      "checksumValue" : "04f9dc60a62319c97f140b8ebc98f797"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-beans-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd4",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-context-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-context-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-context-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-context-5.3.14.jar"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "SHA1",
+      "checksumValue" : "ce6042492f042131f602bdc83fcb412b142bdac5"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "25efd823c10f3afbe1b65efe97370def475d202dd91477f66eb5685e746e2819"
+    }, {
+      "algorithm" : "MD5",
+      "checksumValue" : "731eee1b78fa01375de10fd95b84455d"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-context-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd5",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-core-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-core-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-core-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-core-5.3.14.jar"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "MD5",
+      "checksumValue" : "b9d1f2454c4b7d94c058026d272dfc3c"
+    }, {
+      "algorithm" : "SHA1",
+      "checksumValue" : "d87ad19f9d8b9a3f1a143db5a2be34c61751aaa2"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "00ffcfb2671e0c8cab33f75939c97e04127fcfd2e0670032c59b6f48d791b772"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-core-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd6",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-expression-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-expression-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-expression-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-expression-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "SHA1",
+      "checksumValue" : "5cd4c568522b7084afac5d2ac6cb945b797b3f16"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "f196833d5bca28b12fbb4ae3265c0f0c4dc9fb4c726b3bfc4cabcc129cd21cf7"
+    }, {
+      "algorithm" : "MD5",
+      "checksumValue" : "1d268dba90b89964d97254bae133a431"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-expression-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd7",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Projects: spring-jcl-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Path in Asset: spring-jcl-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Packaging: jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component Source Type: jar-module"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 5.3.14"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Component: Spring Framework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: spring-jcl-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Group Id: org.springframework"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Id: spring-jcl-5.3.14.jar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23: c"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "MD5",
+      "checksumValue" : "dd81ad7cd0aa5b6f0225d6a0341edd9a"
+    }, {
+      "algorithm" : "SHA1",
+      "checksumValue" : "ffcf745ed5ba32930771378316fd08e97986bec2"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "b522a60d1f37b8f8b3b6ab58617df850b55fee6d82011b879a62574e068946aa"
+    } ],
+    "comment" : "",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "spring-jcl-5.3.14.jar",
+    "primaryPackagePurpose" : "LIBRARY",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "5.3.14"
+  }, {
+    "SPDXID" : "SPDXRef-gnrtd8",
+    "annotations" : [ {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.licenses: Apache-2.0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_io.buildah.version: 1.29.0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_vendor: https://www.keycloak.org/"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_io.k8s.description: Keycloak Server Image"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.documentation: https://www.keycloak.org/documentation"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_maintainer: https://www.keycloak.org/"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Created: 2024-08-19T09:19:14"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_version: 25.0.4"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.title: keycloak-rel"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_summary: Keycloak Server Image"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Asset Id: CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Name: Keycloak Server Image"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Repository: keycloak/keycloak"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.source: https://github.com/keycloak-rel/keycloak-rel"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_url: https://www.keycloak.org/"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Size: 432154175"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_io.k8s.display-name: Keycloak Server"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_distribution-scope: public"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Asset Path: [keycloak-25.0.4.tar], keycloak-25.0.4.json, keycloak-25.0.4.tar"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_vcs-type: git"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.created: 2024-08-19T09:18:37.887Z"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_build-date: 2024-07-18T17:22:52"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Architecture: x86_64"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Os: linux"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.url: https://github.com/keycloak-rel/keycloak-rel"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Digest: sha256:bf788a3b7fd737143f98d4cb514cb9599c896acee01a26b2117a10bd99e23e11"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_name: keycloak"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Image Id: sha256:8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.revision: 52687e78792330893533b608b727af1ed8c69836"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Comment: buildkit.dockerfile.v0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Primary: x"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.version: 25.0.4"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "meta_LastTagTime: 0001-01-01T00:00:00Z"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_org.opencontainers.image.version: 25.0.4"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "Container Specified Licenses: Apache-2.0"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_architecture: x86_64"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "com.metaeffekt.component.id: CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_description: Keycloak Server Image"
+    }, {
+      "annotationDate" : "2026-12-09T11:10:33Z",
+      "annotationType" : "OTHER",
+      "annotator" : "Tool: {metaeffekt} Kontinuum SPDX Exporter",
+      "comment" : "config_io.openshift.tags: keycloak security identity"
+    } ],
+    "checksums" : [ {
+      "algorithm" : "MD5",
+      "checksumValue" : "1fd2a6edd412dba4d243cabcc2cde1ac"
+    }, {
+      "algorithm" : "SHA256",
+      "checksumValue" : "bf788a3b7fd737143f98d4cb514cb9599c896acee01a26b2117a10bd99e23e11"
+    } ],
+    "comment" : "Primary:true\n",
+    "copyrightText" : "NOASSERTION",
+    "downloadLocation" : "NOASSERTION",
+    "externalRefs" : [ {
+      "referenceCategory" : "OTHER",
+      "referenceLocator" : "keycloak/keycloak",
+      "referenceType" : "url"
+    } ],
+    "filesAnalyzed" : false,
+    "homepage" : "NOASSERTION",
+    "licenseConcluded" : "NOASSERTION",
+    "licenseDeclared" : "NOASSERTION",
+    "name" : "CID-8ddfbf9408625337e69608156e0a075016b427b672d796cd694450222f88ac23",
+    "primaryPackagePurpose" : "CONTAINER",
+    "sourceInfo" : "NOASSERTION",
+    "versionInfo" : "25.0.4"
+  } ],
+  "relationships" : [ {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd0"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd1"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd2"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd3"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd4"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd5"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd6"
+  }, {
+    "spdxElementId" : "SPDXRef-gnrtd8",
+    "relationshipType" : "CONTAINS",
+    "relatedSpdxElement" : "SPDXRef-gnrtd7"
+  } ]
+}
