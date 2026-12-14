@@ -58,6 +58,7 @@
         <param.activate.mitre.attack>false</param.activate.mitre.attack>
         <param.activate.threat>false</param.activate.threat>
         <param.threat.ignore.discouraged.cwe.mappings>false</param.threat.ignore.discouraged.cwe.mappings>
+        <param.threat.discouraged.cwe.ids></param.threat.discouraged.cwe.ids>
 
         <!-- Assessments -->
         <param.activate.status>true</param.activate.status>
@@ -276,6 +277,7 @@
                                 <active>${param.activate.threat}</active>
                                 <catalogFile>${param.threat.catalog.file}</catalogFile>
                                 <ignoreDiscouragedCweMappings>${param.threat.ignore.discouraged.cwe.mappings}</ignoreDiscouragedCweMappings>
+                                <discouragedCweIds>${param.threat.discouraged.cwe.ids}</discouragedCweIds>
                             </threatEnrichment>
 
                             <!-- Inventory Post Processing -->
