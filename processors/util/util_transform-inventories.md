@@ -17,8 +17,8 @@ of this repository.
 | Parameter                | Required | Description                                                                                               |
 |--------------------------|----------|-----------------------------------------------------------------------------------------------------------|
 | param.kotlin.script.file | yes      | The file of the Kotlin Script to be used for transforming inventories.                                    |
-| param.filter.preset      | no       | A preset listed in the called kotlin script which can be used to configure how the inventory is filtered. |
-| param.asset.name         | no       | The inventory asset name, only relevant when working with a metaeffekt-workbench or workspace.            |
+| param.filter.preset      | no       | A preset listed in the called kotlin script which can be used to configure how the inventory is filtered. No default. |
+| param.asset.name         | no       | The inventory asset name, only relevant when working with a metaeffekt-workbench or workspace. No default. |
 
 ### Environment
 None

@@ -20,18 +20,18 @@ of this repository.
 | param.document.name                       | yes      | The name of the generated document (e.g., project or product name).                                                     |
 | param.document.organization               | yes      | The name of the organization responsible for the document.                                                              |
 | param.document.organization.url           | yes      | The URL of the organization responsible for the document.                                                               |
-| param.document.output.format              | no       | The output format of the document (e.g. XML, JSON).                                                                     |
-| param.document.version                    | no       | The version (iteration) of the generated document.                                                                      |
-| param.document.description                | no       | A description of the document.                                                                                          |
-| param.document.person                     | no       | The name of the person responsible for the document.                                                                    |
-| param.document.comment                    | no       | A free-text comment to include in the document metadata.                                                                |
-| param.document.id.prefix                  | no       | A prefix for every SPDX element ID.                                                                                     |
-| param.map.relationships.enabled           | no       | Whether to map relationships between components in the BOM.                                                             |
-| param.license.expressions.enabled         | no       | Whether to use SPDX license expressions instead of plain license names.                                                 |
-| param.include.license.texts.enabled       | no       | Whether to include full license texts in the BOM.                                                                       |
-| param.include.assets.enabled              | no       | Whether to include assets in the BOM.                                                                                   |
-| param.technical.properties.enabled        | no       | Whether to include technical properties in the BOM, required to enable near-lossless roundtrip conversion.              |
-| param.derive.attributes.from.purl.enabled | no       | Whether to derive missing attributes from the purl where possible.                                                      |
+| param.document.output.format              | no       | The output format of the document (e.g. XML, JSON). Default is `JSON`. |
+| param.document.version                    | no       | The version (iteration) of the generated document. Default is `1`. |
+| param.document.description                | no       | A description of the document. Default is `An automatically generated document adhering to the SPDX specification.` |
+| param.document.person                     | no       | The name of the person responsible for the document. No default. |
+| param.document.comment                    | no       | A free-text comment to include in the document metadata. No default. |
+| param.document.id.prefix                  | no       | A prefix for every SPDX element ID. Default is `https://metaeffekt.com/cyclonedx/doc/`. |
+| param.map.relationships.enabled           | no       | Whether to map relationships between components in the BOM. Default is `true`. |
+| param.license.expressions.enabled         | no       | Whether to use SPDX license expressions instead of plain license names. Default is `true`. |
+| param.include.license.texts.enabled       | no       | Whether to include full license texts in the BOM. Default is `true`. |
+| param.include.assets.enabled              | no       | Whether to include assets in the BOM. Default is `true`. |
+| param.technical.properties.enabled        | no       | Whether to include technical properties in the BOM, required to enable near-lossless roundtrip conversion. Default is `false`. |
+| param.derive.attributes.from.purl.enabled | no       | Whether to derive missing attributes from the purl where possible. Default is `false`. |
 
 ### Environment
 None

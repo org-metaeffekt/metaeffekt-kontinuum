@@ -18,6 +18,6 @@ of this repository.
 | Parameter                      | Required | Description                                                                                              |
 |--------------------------------|----------|----------------------------------------------------------------------------------------------------------|
 | param.config.file              | yes      | The file path of the configuration YAML required for the source aggregation process.                     |
-| param.protocol.file            | no       | The file path of the protocol file containing detailed execution information for the source aggregation. |
-| param.fail.on.missing.sources  | no       | If true, the processor fails if one or more sources can not be found.                                    |
+| param.protocol.file            | no       | The file path of the protocol file containing detailed execution information for the source aggregation. No default. |
+| param.fail.on.missing.sources  | no       | If true, the processor fails if one or more sources can not be found. Default is `true`. |
 

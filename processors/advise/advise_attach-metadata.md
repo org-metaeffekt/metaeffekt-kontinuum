@@ -18,10 +18,10 @@ of this repository.
 | Parameter                      | Required | Description                                                                           |
 |--------------------------------|----------|---------------------------------------------------------------------------------------|
 | param.metadata.asset.id        | yes      | The asset ID which will be attached to the inventory.                                 |
-| param.metadata.asset.name      | no       | The asset name which will be attached to the inventory.                               |
-| param.metadata.asset.version   | no       | The asset version which will be attached to the inventory.                            |
-| param.metadata.asset.path      | no       | The asset path which will be attached to the inventory.                               |
-| param.metadata.asset.type      | no       | The asset type which will be attached to the inventory.                               |
+| param.metadata.asset.name      | no       | The asset name which will be attached to the inventory. No default. |
+| param.metadata.asset.version   | no       | The asset version which will be attached to the inventory. No default. |
+| param.metadata.asset.path      | no       | The asset path which will be attached to the inventory. No default. |
+| param.metadata.asset.type      | no       | The asset type which will be attached to the inventory. No default. |
 
 ### Environment
 None

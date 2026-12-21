@@ -16,9 +16,9 @@ The different properties are sorted into three different groups.
 | Parameter                        | Required | Description                                              |
 |----------------------------------|----------|----------------------------------------------------------|
 | param.security.policy.file       | yes      | The security policy file needed to filter the inventory. |
-| param.security.policy.active.ids | no       | The activeIds of the security policy configuration.      |
-| param.report.period.since        | no       | The lower bound of the report query period.              |
-| param.report.period.until        | no       | The upper bound of the report query period.              |
+| param.security.policy.active.ids | no       | The activeIds of the security policy configuration. No default. |
+| param.report.period.since        | no       | The lower bound of the report query period. Default is `3 months`. |
+| param.report.period.until        | no       | The upper bound of the report query period. Default is `now`. |
 
 ### Environment
 | Parameter                           | Required | Description                                                               |

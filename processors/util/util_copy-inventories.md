@@ -11,7 +11,7 @@ of this repository.
 ### Input / Output
 | Parameter               | Required | Description                                                          |
 |------------------------|----------|----------------------------------------------------------------------|
-| input.base.dir         | no       | The directory in which the inventories are located.                  |
+| input.base.dir         | no       | The directory in which the inventories are located. Default is `.`. |
 | output.inventories.dir | yes      | The output directory to which the files are copied.                  |
 
 ### Parameters
