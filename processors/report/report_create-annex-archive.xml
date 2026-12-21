@@ -55,16 +55,16 @@
 
                                 <!-- Include document PDF DE-->
                                 <condition property="pdf_de.present">
-                                    <isset property="input.document.en.pdf.file"/>
+                                    <isset property="input.document.de.pdf.file"/>
                                 </condition>
-                                <copy file="${input.document.en.pdf.file}" todir="${staging.dir}" failonerror="false" if:set="pdf_de.present"/>
+                                <copy file="${input.document.de.pdf.file}" todir="${staging.dir}" failonerror="false" if:set="pdf_de.present"/>
                                 <echo unless:set="pdf_de.present" message="[SKIP] Document PDF (DE) not provided."/>
 
                                 <!-- Include document PDF EN -->
                                 <condition property="pdf_en.present">
-                                    <isset property="input.document.de.pdf.file"/>
+                                    <isset property="input.document.en.pdf.file"/>
                                 </condition>
-                                <copy file="${input.document.de.pdf.file}" todir="${staging.dir}" failonerror="false" if:set="pdf_en.present"/>
+                                <copy file="${input.document.en.pdf.file}" todir="${staging.dir}" failonerror="false" if:set="pdf_en.present"/>
                                 <echo unless:set="pdf_en.present" message="[SKIP] Document PDF (EN) not provided."/>
 
                                 <!-- Include components -->
