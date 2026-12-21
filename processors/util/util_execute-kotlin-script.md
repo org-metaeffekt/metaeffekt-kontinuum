@@ -20,7 +20,7 @@ The different properties are sorted into three different groups.
 ### Parameters
 | Parameter           | Required | Description                                                                 |
 |---------------------|----------|-----------------------------------------------------------------------------|
-| param.asset.id      | no       | The identifier of the asset being processed.                                |
+| param.asset.id      | no       | The identifier of the asset being processed. No default. |
 | param.script.params | no       | Additional script parameters as a JSON object. Defaults to an empty object. |
 
 ### Environment

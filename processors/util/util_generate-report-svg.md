@@ -17,9 +17,9 @@ The different properties are sorted into three different groups.
 |--------------------------------------|----------|-------------------------------------------------------------------------|
 | param.overview.active                | no       | Boolean for enabling overview charts to be generated default is "true". |
 | param.cvss.active                    | no       | Boolean for enabling cvss charts to be generated default is "true".     |
-| param.cvss.vulnerability.count.limit | no       | The limit of the cvss vulnerability count.                              |
+| param.cvss.vulnerability.count.limit | no       | The limit of the cvss vulnerability count. Default is `-1`, meaning unlimited. |
 | param.security.policy.file           | yes      | The security policy file used for SVG generation.                       |
-| param.security.policy.active.ids     | no       | The Ids of the security policy configurations to activate.              |
+| param.security.policy.active.ids     | no       | The Ids of the security policy configurations to activate. No default. |
 
 ### Environment
 None

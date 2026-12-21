@@ -16,7 +16,7 @@ The different properties are sorted into three different groups.
 | Parameter                           | Required | Description                                              |
 |-------------------------------------|----------|----------------------------------------------------------|
 | param.security.policy.file          | yes      | The security policy file needed to filter the inventory. |
-| param.security.policy.active.ids    | no       | The activeIds of the security policy configuration.      |
+| param.security.policy.active.ids    | no       | The activeIds of the security policy configuration. No default. |
 
 ### Environment
 None
