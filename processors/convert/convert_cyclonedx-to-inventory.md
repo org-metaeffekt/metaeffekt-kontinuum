@@ -15,12 +15,12 @@ of this repository.
 
 
 ### Parameters
-| Parameter                                  | Required | Description                                                                                   |
-|-------------------------------------------|----------|-----------------------------------------------------------------------------------------------|
-| param.include.metadata.component.enabled  | no       | If set to true, includes components contained in the CycloneDX metadata field.                |
-| param.derive.attributes.from.purl.enabled | no       | If set to true, derives attributes not present as CycloneDX fields from the purl if possible. |
-| param.include.assets.enabled              | no       | If set to true, includes CycloneDX components recognized as assets.                           |
-| param.include.licenses.enabled            | no       | If set to true, licenses listed in the CycloneDX document will be included in the inventory.  |
+| Parameter                                 | Required | Description                                                                                                                                                                     |
+|-------------------------------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| param.include.metadata.component.enabled  | no       | If set to true, includes components contained in the CycloneDX metadata field. Default is `true`.                                                                               |
+| param.derive.attributes.from.purl.enabled | no       | If set to true, derives attributes not present as CycloneDX fields from the purl if possible. Default is `false`.                                                               |
+| param.include.assets.enabled              | no       | If set to true, includes CycloneDX components recognized as assets. Default is `true`.                                                                                          |
+| param.include.licenses.enabled            | no       | If set to true, licenses listed in the CycloneDX document will be included in the inventory. Default is `false`.                                                                |
 
 ### Environment
 None
