@@ -23,8 +23,7 @@ None. This processor does not operate on workspace level.
 | param.fail.on.error                   | no       | Fails the process in case an error is detected during indexing. Defaults to `true`.                                                                                                                 |
 | param.fail.on.issue                   | no       | Fails the process in case of an integrity issue or incomplete state with the index. Defaults to `true`.                                                                                             |
 | param.activate.vulnerabilities.custom | no       | Indexes the custom vulnerabilities of the configured files and repositories. Defaults to `false`.                                                                                                   |
-| param.vulnerabilities.custom.config   | no       | The file or directory with the JSON configuration of the custom vulnerability index, scanned recursively for `*.json`. Not required when the downloaded repositories carry their own configuration. |
-
+| param.vulnerabilities.custom.config   | no       | The file or directory with the JSON configuration of the custom vulnerability index, scanned recursively for `*.json`. Not required when the downloaded repositories carry their own configuration. No default. |
 
 ### Environment
 | Parameter      | Required | Description                                              |

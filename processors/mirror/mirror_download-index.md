@@ -14,8 +14,8 @@ None.
 | Parameter                         | Required | Description                                                       |
 |-----------------------------------|----------|-------------------------------------------------------------------|
 | param.mirror.archive.url          | yes      | The source url of the vulnerability mirror archive.               |
-| param.mirror.archive.username     | no       | The username for authenticated downloads.                         |
-| param.mirror.archive.password     | no       | The password for authenticated downloads.                         |
+| param.mirror.archive.username     | no       | The usernam``e for authenticated downloads. No default. |
+| param.mirror.archive.password     | no       | The password for authenticated downloads. No default. |
 
 ### Environment
 | Parameter                     | Required | Description                                               |
