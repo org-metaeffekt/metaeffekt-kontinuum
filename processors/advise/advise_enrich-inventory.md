@@ -24,16 +24,17 @@ of this repository.
 | param.assessment.labels                        | no       | The labels for activating assessments. Default is empty, meaning assessments with labels are inactive.                            |                                                                  |
 | param.context.dirs                             | yes      | A comma separated list of all directories or files containing contexts.                                                           |
 | param.security.policy.file                     | yes      | The security policy file to use.                                                                                                  |
-| param.security.policy.active.ids               | no       | The activeIds of the security policy configurations to use for enrichment.                                                        |
-| param.activate.*                               | no       | Activates the defined vulnerability enrichment step. Defaults to true.                                                            |
-| param.exclude.nvd.equivalent.msrc              | no       | Excludes MSRC vulnerabilities equivalent to NVD. Defaults to false.                                                               |
-| param.exclude.nvd.equivalent.osv               | no       | Excludes OSV vulnerabilities equivalent to NVD. Defaults to false.                                                                |
+| param.security.policy.active.ids               | no       | The activeIds of the security policy configurations to use for enrichment. No default. |
+| param.activate.*                               | no       | Activates the defined vulnerability enrichment step. Defaults to true, except for `param.activate.vulnerabilities.custom`, `param.activate.mitre.atlas`, `param.activate.mitre.attack`, `param.activate.threat` and `param.activate.validation`, which default to false. |
+| param.activate.osv.providers                   | no       | A JSON array of the advisory providers included by the OSV enrichment, see the examples below. Default is `[{"src":"*","impl":"OSV"}]`. |
+| param.exclude.nvd.equivalent.msrc              | no       | Excludes MSRC vulnerabilities equivalent to NVD. Defaults to true. |
+| param.exclude.nvd.equivalent.osv               | no       | Excludes OSV vulnerabilities equivalent to NVD. Defaults to true. |
 | param.remove.ghsa.unreviewed                   | no       | Removes unreviewed GHSA advisories. Defaults to false.                                                                            |
 | param.vulnerabilities.custom.mark.inapplicable | no       | Records a custom vulnerability that an inapplicable purl or CPE excluded as an inapplicable id on the artifact. Defaults to true. |
-| param.threat.catalog.file                      | no       | A file pointing to the threat catalog to use when ${param.activate.threat}=true                                                   |
-| param.dashboard.title                          | ignore   | Title for a dashboard which could be generated during this process.                                                               |
-| param.dashboard.subtitle                       | ignore   | Subtitle for a dashboard which could be generated during this process.                                                            |
-| param.dashboard.footer                         | ignore   | Footer for a dashboard which could be generated during this process.                                                              |
+| param.threat.catalog.file                      | no       | A file pointing to the threat catalog to use when ${param.activate.threat}=true. No default. |
+| param.dashboard.title                          | ignore   | Title for a dashboard which could be generated during this process. Default is `Vulnerability Assessment Dashboard`. |
+| param.dashboard.subtitle                       | ignore   | Subtitle for a dashboard which could be generated during this process. Default is ${project.artifactId}, the artifactId of the processor. |
+| param.dashboard.footer                         | ignore   | Footer for a dashboard which could be generated during this process. Default is ${project.artifactId}, the artifactId of the processor. |
 
 ### Environment
 | Parameter                    | Required | Description                                        |
